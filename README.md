@@ -36,13 +36,13 @@ The backend is built using **Java Spring Boot**, exposing **REST APIs** that the
 
 ## 🎥 Working Demo
 
-📺 [Watch Full Demo on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+📺 [Watch Full Demo on YouTube](https://youtu.be/b_vqCbqCo-g)
 
 ---
 ## 🔌 Integration
 
-### FRONTEND : 
-### BACKEND : 
+### FRONTEND : https://github.com/RP2025/Employee_Management_Frontend
+### BACKEND : https://github.com/RP2025/Employee_Management_Backend
 
 ---
 

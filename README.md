@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# 👩‍💻 Employee Management System – React + Spring Boot (Java)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a full-stack **Employee Management System** that enables users to **Create, Read, Update, and Delete (CRUD)** employee records via a responsive React-based frontend and a robust Java Spring Boot REST API backend.
 
-## Available Scripts
+The app demonstrates how frontend and backend technologies can be combined to build a fully functional web application, making it ideal for learning and showcasing **full-stack development** skills.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📄 Project Description
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+This project offers a complete CRUD solution to manage employee data, with functionality to:
+- 📋 List all employees
+- ➕ Add a new employee
+- 📝 Update employee details
+- ❌ Delete employee records
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The backend is built using **Java Spring Boot**, exposing **REST APIs** that the frontend (developed in **React**) consumes via native `fetch()` calls. The backend auto-seeds a few employee records when the server starts.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## ⚙️ Tech Stack
 
-### `npm run build`
+### 🔹 Frontend
+- React JS (Functional Components + Hooks)
+- Native Fetch API for HTTP requests
+- Basic styling / responsive design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🔹 Backend
+- Java 17+
+- Spring Boot
+- Spring Data JPA + Hibernate
+- RESTful API
+- H2
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🎥 Working Demo
 
-### `npm run eject`
+📺 [Watch Full Demo on YouTube](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
+## 🔌 Integration
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### FRONTEND : 
+### BACKEND : 
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🧠 What is CRUD?
 
-## Learn More
+**CRUD** stands for:
+| Operation | HTTP Method | Description            |
+|-----------|-------------|------------------------|
+| Create    | POST        | Add new employee       |
+| Read      | GET         | Get employee(s)        |
+| Update    | PUT         | Modify employee info   |
+| Delete    | DELETE      | Remove employee        |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The backend exposes REST endpoints to perform each of these actions, and the frontend interacts with these via simple HTTP calls.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## 🔌 What is REST API?
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+A **REST API** is a set of HTTP-based endpoints that allow communication between client and server. It follows stateless, resource-based conventions.
 
-### Analyzing the Bundle Size
+In this project:
+- The backend exposes endpoints like `/employees`, `/employees/{id}`
+- The frontend calls these endpoints using HTTP methods like `GET`, `POST`, `PUT`, and `DELETE`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
